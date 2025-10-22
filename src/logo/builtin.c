@@ -4810,13 +4810,15 @@ static const FFlogo T[] = {
     },
     // TempleOS
     {
-        .names = {"TempleOS"},
-        .lines = FASTFETCH_DATATEXT_LOGO_TEMPLEOS,
+        .names = {"ThunderOS", "thunderos"},
+        .lines = FASTFETCH_DATATEXT_LOGO_THUNDEROS,
         .colors = {
-            FF_COLOR_FG_YELLOW,
-            FF_COLOR_FG_RED,
             FF_COLOR_FG_CYAN,
+            FF_COLOR_FG_BLUE,
+            FF_COLOR_FG_WHITE,
         },
+        .colorKeys = FF_COLOR_FG_CYAN,
+        .colorTitle = FF_COLOR_FG_BLUE,
     },
     // TileOS
     {
